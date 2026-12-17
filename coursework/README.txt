@@ -45,8 +45,8 @@ The function returns (status, result, error_code). On success, status is
 "OK" and error_code is empty. The runner writes row,status,result,error_code.
 
 Commands, after completing the function:
-  python3 batch_runner.py data/normal.csv results.csv
-  python3 batch_runner.py data/mixed.csv mixed-results.csv
+  python3 batch_runner.py coursework/data/normal.csv results.csv
+  python3 batch_runner.py coursework/data/mixed.csv mixed-results.csv
   python3 -m pytest
 
 In the Unix shell taught in the labs, capture operational evidence with:
