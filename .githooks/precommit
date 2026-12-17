@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+python3 -m pytest -v
+
+./scripts/check.sh
