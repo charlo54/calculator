@@ -1,4 +1,5 @@
 # SCCM4910 lab project - a four operation calculator
+#./run.sh
 
 def add(a,b):
 	return a+b
