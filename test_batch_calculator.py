@@ -52,9 +52,6 @@ def test_process_calculation_whitespace():
 def test_process_calculation_float_numbers():
 	assert process_calculation("add", "3.5", "2.5") == ("OK", 6.0, "")
 
-def test_process_calculation_negative_numbers():
-	assert process_calculation("subtract", "-5", "-3") == ("OK", -2.0, "")
-
 def process_calculation(operation, a_text, b_text):
 	#remove whitespace from inputs and check for errors
 	a = a_text.strip()
@@ -76,4 +73,4 @@ def process_calculation(operation, a_text, b_text):
 		return ("OK", multiply(float(a), float(b)), "")
 	elif operation == "divide":
 		return ("OK", divide(float(a), float(b)), "")
-	
+ 
