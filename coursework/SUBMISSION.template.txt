@@ -5,8 +5,8 @@ Rename it SUBMISSION.txt and submit it beside the source ZIP (including .git)
 and the PDF/screenshot of the final CI run.
 Replace every bracketed prompt with your own details.
 
-Student number: 
-Repository URL: [your private GitHub repository; staff will not open it]
+Student number: 40052354
+Repository URL: https://github.com/charlo54/calculator/tree/f1530077c05980f973b1de13275846175e33b08d
 Starting commit: 34eed656d47034997c904a1d1a26ef99e35fb94e
 Final tag: cw-v1.0
 Final commit: [full hash identified by cw-v1.0]
