@@ -9,15 +9,21 @@ Student number: 40052354
 Repository URL: https://github.com/charlo54/calculator/tree/f1530077c05980f973b1de13275846175e33b08d
 Starting commit: 34eed656d47034997c904a1d1a26ef99e35fb94e
 Final tag: cw-v1.0
+
 Final commit: [full hash identified by cw-v1.0]
 Final CI-run URL: [passing run that checked out the final commit]
-Final CI-run evidence file: [name of the PDF/screenshot you submitted]
+
+Final CI-run evidence file: 4910 cw
+
 Native test step and outcome: [step name and result in that run]
 Image-build step and outcome: [step name and result in that run]
 Container smoke-test step and outcome: [step name and result in that run]
 Image tag: [tag built from the final source]
-Image source commit: [must identify the final commit]
+
+Image source commit: ebe3f8eb8eae43eb761652a1b31fda500d81ee1d
+
 Fresh-checkout commit: [must identify the final commit]
-Fresh-checkout outcome: [setup, native tests/batches, hook setup, container
+Fresh-checkout outcome: [setup, native tests/batches, hook setup, container]
 build/runs and smoke-check results: [note any problems]
-Python version and Docker environment: [versions/environment used]
+
+Python version and Docker environment: Python 3.12.3, podman version 4.9.3
