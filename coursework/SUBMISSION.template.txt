@@ -9,7 +9,7 @@ Student number: 40052354
 Repository URL: https://github.com/charlo54/calculator/tree/f1530077c05980f973b1de13275846175e33b08d
 Starting commit: 34eed656d47034997c904a1d1a26ef99e35fb94e
 Final tag: cw-v1.0
-Final commit: 9cbbcc729d1b985bbef07b30de08adbaa03d4037
+Final commit: 36a70d9224964dd27cdb1f39b3a14538b0923184
 Final CI-run URL: https://github.com/charlo54/calculator/releases/tag/cw-v1.0
 Final CI-run evidence file: 4910 cw
 
