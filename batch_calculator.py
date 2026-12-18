@@ -26,7 +26,11 @@ def process_calculation(operation, a_text, b_text):
 
     if operation not in ["add", "subtract", "multiply", "divide"]:
         return ("ERROR", "", "UNKNOWN_OPERATION")
-    if not a.replace('.', '', 1).isdigit() or not b.replace('.', '', 1).isdigit():
+    #check if a and b are valid numbers and b can be integers or floats, so we need to check for both
+    try:
+        float(a)
+        float(b)
+    except ValueError:
         return ("ERROR", "", "INVALID_NUMBER")
     if operation == "divide" and float(b) == 0:
         return ("ERROR", "", "DIVISION_BY_ZERO")
